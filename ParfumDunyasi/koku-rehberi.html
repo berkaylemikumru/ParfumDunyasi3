@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koku Rehberi | ParfümDünyası</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Parfüm<span>Dünyası</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="">Ana Sayfa</a></li>
+        <li><a href="urunler.html" class="">Parfümler</a></li>
+        <li><a href="koku-rehberi.html" class="active">Koku Rehberi</a></li>
+        <li><a href="sepet.html" class="">Sepet <span class="cart-badge">0</span></a></li>
+        <li><a href="iletisim.html" class="">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <h2>Kişisel Koku Rehberi</h2>
+      <p>Tercihlerinizi seçin, size en uygun imza parfümü önerelim</p>
+    </div>
+
+    <div class="form-card">
+      <form id="koku-formu">
+        <div class="form-group">
+          <label for="koku-tipi">Hangi koku ailesini daha çok seversiniz?</label>
+          <select id="koku-tipi" required>
+            <option value="odunsu">Odunsu &amp; Baharatlı (Sedir, Oud, Karabiber)</option>
+            <option value="ciceksi">Çiçeksi &amp; Romantik (Gül, Yasemin, Şakayık)</option>
+            <option value="ferah">Ferah &amp; Narenciye (Limon, Deniz Tuzu, Yeşil Çay)</option>
+            <option value="tatli">Tatlı &amp; Oryantal (Vanilya, Amber, Tonka)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="kullanim-zamani">Parfümü genellikle ne zaman kullanacaksınız?</label>
+          <select id="kullanim-zamani" required>
+            <option value="gunduz">Gündüz / Günlük &amp; Ofis Kullanımı</option>
+            <option value="gece">Gece / Özel Davet &amp; Akşam</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Bana Uygun Parfümü Bul</button>
+      </form>
+
+      <div id="oneri-sonuc" class="alert-box alert-success"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ParfümDünyası — Tüm Hakları Saklıdır. | Web Programlama (MBLP213) Dönem Projesi</p>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

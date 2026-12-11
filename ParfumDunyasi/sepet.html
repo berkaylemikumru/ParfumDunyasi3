@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alışveriş Sepeti | ParfümDünyası</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Parfüm<span>Dünyası</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="">Ana Sayfa</a></li>
+        <li><a href="urunler.html" class="">Parfümler</a></li>
+        <li><a href="koku-rehberi.html" class="">Koku Rehberi</a></li>
+        <li><a href="sepet.html" class="active">Sepet <span class="cart-badge">0</span></a></li>
+        <li><a href="iletisim.html" class="">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <h2>Alışveriş Sepetim</h2>
+      <p>Seçtiğiniz parfümleri inceleyin, adet güncelleyin ve siparişinizi tamamlayın</p>
+    </div>
+
+    <div class="cart-layout">
+      <div class="cart-list" id="sepet-listesi"></div>
+
+      <div class="cart-summary">
+        <h3 style="color: var(--gold); margin-bottom: 1.2rem;">Sipariş Özeti</h3>
+        <div class="summary-row">
+          <span>Ara Toplam</span>
+          <span id="ara-toplam">0 ₺</span>
+        </div>
+        <div class="summary-row">
+          <span>Kargo Ücreti</span>
+          <span id="kargo-ucreti">0 ₺</span>
+        </div>
+        <div class="summary-total">
+          <span>Genel Toplam</span>
+          <span id="genel-toplam">0 ₺</span>
+        </div>
+        <button class="btn btn-primary" style="width: 100%;" onclick="siparisiTamamla()">Siparişi Tamamla</button>
+        <div id="siparis-onay" class="alert-box alert-success">
+          Siparişiniz başarıyla alındı! ParfümDünyası'nı tercih ettiğiniz için teşekkür ederiz.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ParfümDünyası — Tüm Hakları Saklıdır. | Web Programlama (MBLP213) Dönem Projesi</p>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim | ParfümDünyası</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Parfüm<span>Dünyası</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="">Ana Sayfa</a></li>
+        <li><a href="urunler.html" class="">Parfümler</a></li>
+        <li><a href="koku-rehberi.html" class="">Koku Rehberi</a></li>
+        <li><a href="sepet.html" class="">Sepet <span class="cart-badge">0</span></a></li>
+        <li><a href="iletisim.html" class="active">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <h2>Bize Ulaşın</h2>
+      <p>Sorularınız, özel parfüm talepleriniz ve önerileriniz için formu doldurun</p>
+    </div>
+
+    <div class="form-card">
+      <form id="iletisim-formu" novalidate>
+        <div class="form-group">
+          <label for="ad-soyad">Adınız Soyadınız</label>
+          <input type="text" id="ad-soyad" placeholder="Örn: Berkay Lemi Kumru" />
+          <div class="error-msg" id="err-ad">Lütfen en az 3 karakterden oluşan adınızı girin.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-posta Adresiniz</label>
+          <input type="email" id="email" placeholder="ornek@eposta.com" />
+          <div class="error-msg" id="err-email">Lütfen geçerli bir e-posta adresi girin.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" rows="5" placeholder="Mesajınızı buraya yazın..."></textarea>
+          <div class="error-msg" id="err-mesaj">Mesajınız en az 10 karakter uzunluğunda olmalıdır.</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Mesajı Gönder</button>
+      </form>
+
+      <div id="iletisim-basari" class="alert-box alert-success">
+        Mesajınız başarıyla iletildi! En kısa sürede size geri dönüş yapılacaktır.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ParfümDünyası — Tüm Hakları Saklıdır. | Web Programlama (MBLP213) Dönem Projesi</p>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
